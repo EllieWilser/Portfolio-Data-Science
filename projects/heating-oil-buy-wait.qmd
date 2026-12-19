@@ -1,0 +1,94 @@
+---
+title: "Can You Save Money by Timing Heating Oil?"
+description: "A buy/wait model for home heating oil, tested against perfect hindsight. Timing the price is not a feasible way for homeowners to save."
+date: 2026-12-19
+categories: [R, tidymodels, XGBoost, time series, residential energy]
+---
+
+In rural communities like the one I grew up in, it is a common belief that you can save
+money on heating oil by buying at the right time. I built a model to test it for upstate
+New York. **Timing the price turned out not to be a feasible way for homeowners to save
+money.** Even a household that knew every price in advance would have saved only about
+$35 per season.
+
+[View the code and full report on GitHub →](https://github.com/EllieWilser/Heating_Oil_Buy_Wait_Model_Feasibility)
+
+## The question
+
+A typical home tank holds about 275 gallons, and a refill can cost over $1,000. Prices
+change a lot over the winter. Given today's prices and how much oil is left, should a
+household refill now or wait?
+
+## What I built
+
+- **A tank calculator** that estimates the days left before a refill is needed, from
+  heating degree days, NOAA climate normals and the National Weather Service forecast.
+- **A buy/wait classifier** that predicts whether the price will drop by at least 5 cents
+  while the household can still wait. I compared logistic regression, random forest and
+  XGBoost.
+- **A backtest in dollars** that replays each winter week by week and compares every
+  strategy with simply refilling when the tank gets low.
+- **A perfect hindsight benchmark**: the cheapest possible refills with every price known
+  in advance. No strategy can beat it under the same refill rules.
+
+The data comes from the EIA (heating oil, wholesale and crude prices, fuel stocks) and
+NOAA (Albany temperatures), going back to 2005.
+
+## Results
+
+```{r}
+#| label: savings-chart
+#| fig-width: 8
+#| fig-height: 3.8
+#| fig-dpi: 200
+#| fig-alt: "Bar charts of average savings per season compared with refilling at the reserve level. Over 12 earlier seasons: perfect hindsight $35, XGBoost $9, logistic regression $6, random forest $1, fill early with no model minus $3. Over 2 test seasons: perfect hindsight $93, XGBoost $71, logistic regression $79, random forest $48, fill early $64."
+library(ggplot2)
+
+# Results from the full report (oil_refill.qmd in the project repo)
+strategies <- c("Perfect hindsight", "XGBoost", "Logistic regression",
+                "Random forest", "Fill early, no model")
+periods <- c("12 earlier seasons (2012-13 to 2023-24)", "2 test seasons (2024-25, 2025-26)")
+savings <- data.frame(
+  strategy = factor(rep(strategies, 2), levels = rev(strategies)),
+  period   = factor(rep(periods, each = 5), levels = periods),
+  amount   = c(35.19, 8.88, 5.56, 1.07, -2.65, 92.55, 71.18, 79.15, 47.53, 64.44)
+)
+savings$label <- paste0(ifelse(savings$amount < 0, "-", ""), "$", round(abs(savings$amount)))
+
+ggplot(savings, aes(amount, strategy, fill = strategy == "Perfect hindsight")) +
+  geom_col(width = 0.6) +
+  geom_vline(xintercept = 0, color = "#8a7c72", linewidth = 0.4) +
+  geom_text(aes(x = pmax(amount, 0), label = label), hjust = -0.25, color = "#3b2f2a", size = 4) +
+  facet_wrap(~period) +
+  scale_fill_manual(values = c(`TRUE` = "#c2410c", `FALSE` = "#a3968b"), guide = "none") +
+  scale_x_continuous(expand = expansion(mult = c(0.02, 0.14))) +
+  labs(x = NULL, y = NULL, title = "Average savings per season vs. refilling at the reserve level") +
+  theme_minimal(base_size = 13) +
+  theme(
+    plot.background    = element_rect(fill = "#fbf6ef", color = NA),
+    text               = element_text(color = "#3b2f2a"),
+    axis.text.y        = element_text(color = "#3b2f2a"),
+    axis.text.x        = element_blank(),
+    panel.grid         = element_blank(),
+    strip.text         = element_text(hjust = 0, color = "#3b2f2a"),
+    panel.spacing.x    = unit(1.5, "lines"),
+    plot.title.position = "plot"
+  )
+```
+
+- **The savings did not last.** The models looked good on the two test seasons, but over
+  the 12 earlier seasons the best one saved only about $9 per season.
+- **A better model would not fix it.** Perfect hindsight saved about $35 per season over
+  those 12 seasons, and about 2% of the cost in the test seasons.
+- **Using less oil matters more.** For comparison, weatherization cut fuel oil use by
+  17.7% in a study of Northeast homes
+  ([Oak Ridge National Laboratory, 1994](https://www.osti.gov/biblio/10110514)).
+
+## Limitations
+
+The prices are weekly New York averages, not a dealer's quote. The results cover one
+weather station, one tank size and an assumed rate of oil use.
+
+## Tools
+
+R · tidyverse · tidymodels · ranger · XGBoost · Quarto · EIA and NOAA APIs
