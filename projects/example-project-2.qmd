@@ -2,6 +2,7 @@
 title: "Example Project 2"
 description: "One-sentence summary of what this project does."
 date: 2026-10-09
+draft: true          # placeholder, hidden from the live site
 categories: [R, dplyr, ggplot2]
 ---
 
