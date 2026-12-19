@@ -3,6 +3,8 @@ title: "Can You Save Money by Timing Heating Oil?"
 description: "A buy/wait model for home heating oil, tested against perfect hindsight. Timing the price is not a feasible way for homeowners to save."
 date: 2026-12-19
 categories: [R, tidymodels, XGBoost, time series, residential energy]
+resources:
+  - heating-oil-report.html
 ---
 
 In rural communities like the one I grew up in, it is a common belief that you can save
@@ -11,7 +13,9 @@ New York. **Timing the price turned out not to be a feasible way for homeowners 
 money.** Even a household that knew every price in advance would have saved only about
 $35 per season.
 
-[View the code and full report on GitHub →](https://github.com/EllieWilser/Heating_Oil_Buy_Wait_Model_Feasibility)
+[Read the full report →](heating-oil-report.html){target="_blank"}
+
+[View the code on GitHub →](https://github.com/EllieWilser/Heating_Oil_Buy_Wait_Model_Feasibility)
 
 ## The question
 
