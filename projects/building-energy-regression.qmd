@@ -1,0 +1,100 @@
+---
+title: "What Drives Building Energy Use Beyond Square Footage?"
+description: "Weighted regression on EIA survey data for U.S. homes and commercial buildings. A few easy to find data points improve energy estimates a lot compared to square footage alone."
+date: 2026-12-22
+categories: [R, regression, survey weights, residential energy, commercial energy]
+resources:
+  - household-energy-report.html
+  - commercial-energy-report.html
+---
+
+My analysis is motivated by finding ways to improve energy estimations using easy to find
+data points for large scale estimations. Square footage is the most common way to estimate
+how much energy a building uses. I tested how well it works on its own, and how much the
+estimate improves when I add data points that are easy to find, like building type, region,
+year built and main heating fuel. **Building type and heating fuel improve the estimate a lot
+for both homes and commercial buildings.**
+
+[Read the homes report →](household-energy-report.html){target="_blank"}
+
+[Read the commercial buildings report →](commercial-energy-report.html){target="_blank"}
+
+[View the code on GitHub →](https://github.com/EllieWilser/household-energy-regression)
+
+## The question
+
+How well does square footage predict total annual energy use (BTUs), and how much does a
+multi-linear model improve when I add building type, census region, year built and main
+heating fuel?
+
+## What I did
+
+- **Two EIA surveys.** The 2020 Residential Energy Consumption Survey (RECS) covers 18,496
+  U.S. homes. The 2018 Commercial Buildings Energy Consumption Survey (CBECS) covers 6,436
+  U.S. commercial buildings.
+- **Log transformed** BTUs and square footage, since both are very right skewed.
+- **Weighted linear models**, adding predictors one step at a time and comparing adjusted
+  R² and RSS.
+- **Survey design.** I used the EIA replicate weights with the R `survey` package, so the
+  p-values account for how each survey was sampled.
+
+## Results
+
+```{r}
+#| label: r2-chart
+#| fig-width: 8
+#| fig-height: 3.8
+#| fig-dpi: 200
+#| fig-alt: "Bar charts of adjusted R squared as predictors are added. Homes (RECS): square footage only 0.34, plus housing type and region 0.51, plus year built and heating fuel 0.63. Commercial buildings (CBECS): square footage only 0.54, plus building type and region 0.70, plus year built and heating fuel 0.75."
+library(ggplot2)
+
+# Results from the full reports (household-energy-regression repo)
+steps <- c("Square footage only", "+ Type and region", "+ Year built and heating fuel")
+surveys <- c("Homes (RECS 2020)", "Commercial buildings (CBECS 2018)")
+fit <- data.frame(
+  step   = factor(rep(steps, 2), levels = rev(steps)),
+  survey = factor(rep(surveys, each = 3), levels = surveys),
+  r2     = c(0.339, 0.509, 0.629, 0.536, 0.699, 0.752)
+)
+fit$label <- sprintf("%.2f", fit$r2)
+
+ggplot(fit, aes(r2, step, fill = step == "+ Year built and heating fuel")) +
+  geom_col(width = 0.6) +
+  geom_text(aes(label = label), hjust = -0.25, color = "#3b2f2a", size = 4) +
+  facet_wrap(~survey) +
+  scale_fill_manual(values = c(`TRUE` = "#c2410c", `FALSE` = "#a3968b"), guide = "none") +
+  scale_x_continuous(limits = c(0, 1), expand = expansion(mult = c(0, 0.02))) +
+  labs(x = NULL, y = NULL, title = "Adjusted R² as easy to find data points are added") +
+  theme_minimal(base_size = 13) +
+  theme(
+    plot.background    = element_rect(fill = "#fbf6ef", color = NA),
+    text               = element_text(color = "#3b2f2a"),
+    axis.text.y        = element_text(color = "#3b2f2a"),
+    axis.text.x        = element_blank(),
+    panel.grid         = element_blank(),
+    strip.text         = element_text(hjust = 0, color = "#3b2f2a"),
+    panel.spacing.x    = unit(1.5, "lines"),
+    plot.title.position = "plot"
+  )
+```
+
+- **Square footage alone misses a lot.** It explains about 34% of the variation for homes
+  and 54% for commercial buildings.
+- **The full models cut the RSS by 44% for homes and 47% for commercial buildings.**
+- **For homes, heating fuel matters most.** Electric heated homes use about 39% fewer BTUs
+  than similar homes heated with natural gas.
+- **For commercial buildings, building type matters most.** Restaurants and grocery stores
+  use about four times as much energy as offices of the same size, and warehouses about 53%
+  less.
+- **Year built helps for homes but not for commercial buildings.** Homes built in 2016-2020
+  use about 22% less energy than homes built before 1950.
+
+## Limitations
+
+The surveys measure energy used at the building, so electric heating looks more efficient
+than it would in a source energy comparison. Wood is not counted in either energy total,
+and propane is not counted in the commercial total. The latest public CBECS energy data is from 2018.
+
+## Tools
+
+R · dplyr · ggplot2 · survey · Quarto · EIA RECS and CBECS microdata

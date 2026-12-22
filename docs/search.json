@@ -14,7 +14,7 @@
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "A directory of my data science projects. Click a card to see the full write-up, or use the categories on the right to filter.\n\n\n\n\n\n\n\n\n\n\n\nCan You Save Money by Timing Heating Oil?\n\n\n\nR\n\ntidymodels\n\nXGBoost\n\ntime series\n\nresidential energy\n\n\n\nA buy/wait model for home heating oil, tested against perfect hindsight. Timing the price is not a feasible way for homeowners to save.\n\n\n\nDec 19, 2026\n\n\n\n\n\n\nNo matching items",
+    "text": "A directory of my data science projects. Click a card to see the full write-up, or use the categories on the right to filter.\n\n\n\n\n\n\n\n\n\n\n\nWhat Drives Building Energy Use Beyond Square Footage?\n\n\n\nR\n\nregression\n\nsurvey weights\n\nresidential energy\n\ncommercial energy\n\n\n\nWeighted regression on EIA survey data for U.S. homes and commercial buildings. A few easy to find data points improve energy estimates a lot compared to square footage…\n\n\n\nDec 22, 2026\n\n\n\n\n\n\n\n\n\n\nCan You Save Money by Timing Heating Oil?\n\n\n\nR\n\ntidymodels\n\nXGBoost\n\ntime series\n\nresidential energy\n\n\n\nA buy/wait model for home heating oil, tested against perfect hindsight. Timing the price is not a feasible way for homeowners to save.\n\n\n\nDec 19, 2026\n\n\n\n\n\n\nNo matching items",
     "crumbs": [
       "Projects"
     ]
@@ -161,5 +161,47 @@
     "title": "Can You Save Money by Timing Heating Oil?",
     "section": "Tools",
     "text": "Tools\nR · tidyverse · tidymodels · ranger · XGBoost · Quarto · EIA and NOAA APIs"
+  },
+  {
+    "objectID": "projects/building-energy-regression.html",
+    "href": "projects/building-energy-regression.html",
+    "title": "What Drives Building Energy Use Beyond Square Footage?",
+    "section": "",
+    "text": "My analysis is motivated by finding ways to improve energy estimations using easy to find data points for large scale estimations. Square footage is the most common way to estimate how much energy a building uses. I tested how well it works on its own, and how much the estimate improves when I add data points that are easy to find, like building type, region, year built and main heating fuel. Building type and heating fuel improve the estimate a lot for both homes and commercial buildings.\nRead the homes report →\nRead the commercial buildings report →\nView the code on GitHub →"
+  },
+  {
+    "objectID": "projects/building-energy-regression.html#the-question",
+    "href": "projects/building-energy-regression.html#the-question",
+    "title": "What Drives Building Energy Use Beyond Square Footage?",
+    "section": "The question",
+    "text": "The question\nHow well does square footage predict total annual energy use (BTUs), and how much does a multi-linear model improve when I add building type, census region, year built and main heating fuel?"
+  },
+  {
+    "objectID": "projects/building-energy-regression.html#what-i-did",
+    "href": "projects/building-energy-regression.html#what-i-did",
+    "title": "What Drives Building Energy Use Beyond Square Footage?",
+    "section": "What I did",
+    "text": "What I did\n\nTwo EIA surveys. The 2020 Residential Energy Consumption Survey (RECS) covers 18,496 U.S. homes. The 2018 Commercial Buildings Energy Consumption Survey (CBECS) covers 6,436 U.S. commercial buildings.\nLog transformed BTUs and square footage, since both are very right skewed.\nWeighted linear models, adding predictors one step at a time and comparing adjusted R² and RSS.\nSurvey design. I used the EIA replicate weights with the R survey package, so the p-values account for how each survey was sampled."
+  },
+  {
+    "objectID": "projects/building-energy-regression.html#results",
+    "href": "projects/building-energy-regression.html#results",
+    "title": "What Drives Building Energy Use Beyond Square Footage?",
+    "section": "Results",
+    "text": "Results\n\n\n\n\n\n\n\n\n\n\nSquare footage alone misses a lot. It explains about 34% of the variation for homes and 54% for commercial buildings.\nThe full models cut the RSS by 44% for homes and 47% for commercial buildings.\nFor homes, heating fuel matters most. Electric heated homes use about 39% fewer BTUs than similar homes heated with natural gas.\nFor commercial buildings, building type matters most. Restaurants and grocery stores use about four times as much energy as offices of the same size, and warehouses about 53% less.\nYear built helps for homes but not for commercial buildings. Homes built in 2016-2020 use about 22% less energy than homes built before 1950."
+  },
+  {
+    "objectID": "projects/building-energy-regression.html#limitations",
+    "href": "projects/building-energy-regression.html#limitations",
+    "title": "What Drives Building Energy Use Beyond Square Footage?",
+    "section": "Limitations",
+    "text": "Limitations\nThe surveys measure energy used at the building, so electric heating looks more efficient than it would in a source energy comparison. Wood is not counted in either energy total, and propane is not counted in the commercial total. The latest public CBECS energy data is from 2018."
+  },
+  {
+    "objectID": "projects/building-energy-regression.html#tools",
+    "href": "projects/building-energy-regression.html#tools",
+    "title": "What Drives Building Energy Use Beyond Square Footage?",
+    "section": "Tools",
+    "text": "Tools\nR · dplyr · ggplot2 · survey · Quarto · EIA RECS and CBECS microdata"
   }
 ]
