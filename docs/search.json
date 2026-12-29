@@ -1,76 +1,5 @@
 [
   {
-    "objectID": "blog.html",
-    "href": "blog.html",
-    "title": "Blog",
-    "section": "",
-    "text": "Welcome to my blog\n\n\n\nnews\n\n\n\n\nWhat I’ll write about here.\n\n\n\n\n\n\nOct 11, 2026\n\n\n\n\n\nNo matching items",
-    "crumbs": [
-      "Blog"
-    ]
-  },
-  {
-    "objectID": "projects.html",
-    "href": "projects.html",
-    "title": "Projects",
-    "section": "",
-    "text": "A directory of my data science projects. Click a card to see the full write-up, or use the categories on the right to filter.\n\n\n\n\n\n\n\n\n\n\n\nWhat Drives Building Energy Use Beyond Square Footage?\n\n\n\nR\n\nregression\n\nsurvey weights\n\nresidential energy\n\ncommercial energy\n\n\n\nWeighted regression on EIA survey data for U.S. homes and commercial buildings. A few easy to find data points improve energy estimates a lot compared to square footage…\n\n\n\nDec 22, 2026\n\n\n\n\n\n\n\n\n\n\nCan You Save Money by Timing Heating Oil?\n\n\n\nR\n\ntidymodels\n\nXGBoost\n\ntime series\n\nresidential energy\n\n\n\nA buy/wait model for home heating oil, tested against perfect hindsight. Timing the price is not a feasible way for homeowners to save.\n\n\n\nDec 19, 2026\n\n\n\n\n\n\nNo matching items",
-    "crumbs": [
-      "Projects"
-    ]
-  },
-  {
-    "objectID": "resume.html",
-    "href": "resume.html",
-    "title": "Resume",
-    "section": "",
-    "text": "Sustainability Analyst (Data Management Lead) · The Resource Group (Ascension) · Remote\nJanuary 2025 – Present\n\nLead data management for Ascension’s sustainability program across more than 75 hospitals and over 400 sites.\nReduced proxy data in the carbon emissions inventory by 83% from baseline, replacing estimates with activity data to improve the accuracy of emissions tracking:\n\nBuilt a Python matching process that linked about 7,000 utility accounts to their properties using addresses, account numbers, ZIP codes, meter IDs and custom string-matching rules.\nSourced activity data for mobile fleet operations, and for district steam and chilled water directly from the provider.\n\nCalculate Scope 1, 2 and 3 greenhouse gas emissions, capturing 12 of 15 Scope 3 categories: every category relevant to hospital operations.\nForecast carbon emissions with time series models and presented the results to leadership to inform planning for a power purchase agreement (PPA).\nBuilt a Tableau waste dashboard used by Environment of Care committees at 40+ sites of care, tracking year-over-year change in recycling, pounds of regulated medical waste per patient day, and recycling as a share of solid waste to drive friendly competition between sites.\nAutomated monthly data validation with Python and BigQuery scheduled queries, including outlier flagging, emails to data owners, and syncing data between Google Sheets and BigQuery. This saves about 10 hours of manual work a month.\n\nTools: Python, R, SQL, BigQuery, Tableau, Power BI, Excel, Google Workspace",
-    "crumbs": [
-      "About",
-      "Resume"
-    ]
-  },
-  {
-    "objectID": "resume.html#experience",
-    "href": "resume.html#experience",
-    "title": "Resume",
-    "section": "",
-    "text": "Sustainability Analyst (Data Management Lead) · The Resource Group (Ascension) · Remote\nJanuary 2025 – Present\n\nLead data management for Ascension’s sustainability program across more than 75 hospitals and over 400 sites.\nReduced proxy data in the carbon emissions inventory by 83% from baseline, replacing estimates with activity data to improve the accuracy of emissions tracking:\n\nBuilt a Python matching process that linked about 7,000 utility accounts to their properties using addresses, account numbers, ZIP codes, meter IDs and custom string-matching rules.\nSourced activity data for mobile fleet operations, and for district steam and chilled water directly from the provider.\n\nCalculate Scope 1, 2 and 3 greenhouse gas emissions, capturing 12 of 15 Scope 3 categories: every category relevant to hospital operations.\nForecast carbon emissions with time series models and presented the results to leadership to inform planning for a power purchase agreement (PPA).\nBuilt a Tableau waste dashboard used by Environment of Care committees at 40+ sites of care, tracking year-over-year change in recycling, pounds of regulated medical waste per patient day, and recycling as a share of solid waste to drive friendly competition between sites.\nAutomated monthly data validation with Python and BigQuery scheduled queries, including outlier flagging, emails to data owners, and syncing data between Google Sheets and BigQuery. This saves about 10 hours of manual work a month.\n\nTools: Python, R, SQL, BigQuery, Tableau, Power BI, Excel, Google Workspace",
-    "crumbs": [
-      "About",
-      "Resume"
-    ]
-  },
-  {
-    "objectID": "resume.html#education",
-    "href": "resume.html#education",
-    "title": "Resume",
-    "section": "Education",
-    "text": "Education\nM.S., Data Science · CUNY School of Professional Studies\nAugust 2026 – December 2029 (expected)\n\nResearch focus: physics-informed machine learning.\nCoursework: DATA 607, Data Acquisition and Management.\n\nB.S., Data Science · Indiana University East\nDecember 2024\n\nGPA: 3.7\nOutstanding Student in Data Science award.",
-    "crumbs": [
-      "About",
-      "Resume"
-    ]
-  },
-  {
-    "objectID": "resume.html#skills",
-    "href": "resume.html#skills",
-    "title": "Resume",
-    "section": "Skills",
-    "text": "Skills\n\nLanguages: R, Python, SQL\nPython: pandas, scikit-learn, TensorFlow, PyTorch\nR: tidyverse, ggplot2, Quarto\nMachine learning: physics-informed neural networks (PINNs)\nStatistical modeling: time series forecasting\nData and visualization: Tableau, Power BI, Excel, PostgreSQL, BigQuery\nWorkflow: Git/GitHub, Google Workspace automation\nSustainability: GHG Protocol (Scope 1, 2 and 3 accounting), GRI Standards",
-    "crumbs": [
-      "About",
-      "Resume"
-    ]
-  },
-  {
-    "objectID": "posts/welcome.html",
-    "href": "posts/welcome.html",
-    "title": "Welcome to my blog",
-    "section": "",
-    "text": "This is my first post. I’ll use this space to write about what I’m learning in data science: tidying messy data, working with databases, and building reports in Quarto."
-  },
-  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Ellie Wilser",
@@ -81,21 +10,21 @@
     ]
   },
   {
-    "objectID": "index.html#my-sustainability-work-at-ascension",
-    "href": "index.html#my-sustainability-work-at-ascension",
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
     "title": "Ellie Wilser",
-    "section": "My sustainability work at Ascension",
-    "text": "My sustainability work at Ascension\n\nCut proxy data in the carbon emissions inventory by 83% by building a Python process that matches utility accounts to property accounts and by sourcing activity data.\nCalculate Scope 1, 2 and 3 emissions, capturing 12 of 15 Scope 3 categories: every category relevant to hospital operations.\nForecast carbon emissions and presented the results to leadership to inform planning for a power purchase agreement.\nBuilt a Tableau waste dashboard used by Environment of Care committees at 40+ sites of care.\nAutomated monthly data validation, saving about 10 hours of manual work a month.\n\nView my full resume →",
+    "section": "About Me",
+    "text": "About Me\nIn my professional career, I’m a sustainability data analyst working where healthcare sustainability meets data science. At The Resource Group, an Ascension subsidiary, I lead data management for Ascension’s sustainability program. This involves calculating Scope 1, 2 and 3 emissions, building dashboards that help sites track progress, and leading automation initiatives.\nOutside of Ascension, I am attending CUNY School of Professional Studies as a Data Science MS student. I recently finished my first semester, where my class projects focused on energy usage (See my project section). In my personal studies of Data Science, I am interested in neural networks that embed scientific principles between different fields like physics, biology and chemistry.",
     "crumbs": [
       "About"
     ]
   },
   {
-    "objectID": "index.html#what-interests-me-in-data-science",
-    "href": "index.html#what-interests-me-in-data-science",
+    "objectID": "index.html#my-sustainability-work-at-ascension",
+    "href": "index.html#my-sustainability-work-at-ascension",
     "title": "Ellie Wilser",
-    "section": "What interests me in data science",
-    "text": "What interests me in data science\nAs I work through my M.S. in Data Science at CUNY School of Professional Studies, I’m most interested in lowering energy use in residential and commercial buildings, especially using data to help residents lower their energy bills.\nOne approach I’m excited about is physics-informed machine learning: models that combine the physical laws behind a system with real-world data, so they stay reliable even when data is limited. These models are a natural fit for complex systems like buildings, where both the physics and the data matter.\nI’m especially interested in using these models to build digital twins, virtual copies of real buildings and systems. A digital twin lets you test a sustainability project before investing. The possibilities with digital twins are endless. Some example use cases:\n\nHVAC upgrades and control strategies, such as scheduling and setpoint changes\nBuilding envelope improvements, like insulation, windows and roofing\nSolar and battery storage sizing\nEnergy demand forecasting and load shifting to lower peak usage and emissions\nCentral plant optimization, such as chillers, boilers and water use\n\nHealthcare facilities are among the most energy-intensive buildings, and they run 24/7. That makes them a high-impact place to get these decisions right.",
+    "section": "My sustainability work at Ascension",
+    "text": "My sustainability work at Ascension\n\nCut proxy data in the carbon emissions inventory by 83% by building a Python process that matches utility accounts to property accounts and by sourcing activity data.\nCalculate Scope 1, 2 and 3 emissions, capturing 12 of 15 Scope 3 categories: every category relevant to hospital operations.\nForecast carbon emissions and presented the results to leadership to inform planning for a power purchase agreement.\nBuilt a Tableau waste dashboard used by Environment of Care committees at 40+ sites of care.\nAutomated monthly data validation, saving about 10 hours of manual work a month.\n\nRead about my professional experience →",
     "crumbs": [
       "About"
     ]
@@ -118,6 +47,23 @@
     "text": "Contact\nelliewilser@gmail.com",
     "crumbs": [
       "About"
+    ]
+  },
+  {
+    "objectID": "posts/welcome.html",
+    "href": "posts/welcome.html",
+    "title": "Welcome to my blog",
+    "section": "",
+    "text": "This is my first post. I’ll use this space to write about what I’m learning in data science: tidying messy data, working with databases, and building reports in Quarto."
+  },
+  {
+    "objectID": "blog.html",
+    "href": "blog.html",
+    "title": "Blog",
+    "section": "",
+    "text": "Welcome to my blog\n\n\n\nnews\n\n\n\n\nWhat I’ll write about here.\n\n\n\n\n\n\nOct 11, 2026\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Blog"
     ]
   },
   {
@@ -177,13 +123,6 @@
     "text": "The question\nHow well does square footage predict total annual energy use (BTUs), and how much does a multilinear model improve with building type, census region, year built and main heating fuel?\nI used two national EIA surveys: RECS 2020 (18,496 homes) and CBECS 2018 (6,436 commercial buildings). I fit weighted linear models on the log of energy use, adding predictors one step at a time."
   },
   {
-    "objectID": "projects/building-energy-regression.html#what-i-did",
-    "href": "projects/building-energy-regression.html#what-i-did",
-    "title": "What Drives Building Energy Use Beyond Square Footage?",
-    "section": "What I did",
-    "text": "What I did\n\nTwo EIA surveys. The 2020 Residential Energy Consumption Survey (RECS) covers 18,496 U.S. homes. The 2018 Commercial Buildings Energy Consumption Survey (CBECS) covers 6,436 U.S. commercial buildings.\nLog transformed BTUs and square footage, since both are very right skewed.\nWeighted linear models, adding predictors one step at a time and comparing adjusted R² and RSS.\nSurvey design. I used the EIA replicate weights with the R survey package, so the p-values account for how each survey was sampled."
-  },
-  {
     "objectID": "projects/building-energy-regression.html#results",
     "href": "projects/building-energy-regression.html#results",
     "title": "What Drives Building Energy Use Beyond Square Footage?",
@@ -205,13 +144,57 @@
     "text": "Tools\nR | dplyr | ggplot2 | survey | Quarto | EIA RECS and CBECS microdata"
   },
   {
-    "objectID": "index.html#about-me",
-    "href": "index.html#about-me",
-    "title": "Ellie Wilser",
-    "section": "About Me",
-    "text": "About Me\nIn my professional career, I’m a sustainability data analyst working where healthcare sustainability meets data science. At The Resource Group, an Ascension subsidiary, I lead data management for Ascension’s sustainability program. This involves calculating Scope 1, 2 and 3 emissions, building dashboards that help sites track progress, and leading automation initiatives.\nOutside of Ascension, I am attending CUNY School of Professional Studies as a Data Science MS student. I recently finished my first semester, where my class projects focused on energy usage (See my project section). In my personal studies of Data Science, I am interested in neural networks that embed scientific principles between different fields like physics, biology and chemistry.",
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "A directory of my data science projects. Click a card to see the full write-up, or use the categories on the right to filter.\n\n\n\n\n\n\n\n\n\n\n\nWhat Drives Building Energy Use Beyond Square Footage?\n\n\n\nR\n\nregression\n\nsurvey weights\n\nresidential energy\n\ncommercial energy\n\n\n\nWeighted regression on EIA survey data for U.S. homes and commercial buildings. A few easy to find data points improve energy estimates a lot compared to square footage…\n\n\n\nDec 22, 2026\n\n\n\n\n\n\n\n\n\n\nCan You Save Money by Timing Heating Oil?\n\n\n\nR\n\ntidymodels\n\nXGBoost\n\ntime series\n\nresidential energy\n\n\n\nA buy/wait model for home heating oil, tested against perfect hindsight. Timing the price is not a feasible way for homeowners to save.\n\n\n\nDec 19, 2026\n\n\n\n\n\n\nNo matching items",
     "crumbs": [
-      "About"
+      "Projects"
+    ]
+  },
+  {
+    "objectID": "professional-experience.html",
+    "href": "professional-experience.html",
+    "title": "Professional Experience",
+    "section": "",
+    "text": "The Resource Group (Ascension) · Remote\nJanuary 2025 – Present\nI lead data management for Ascension’s sustainability program, which covers more than 75 hospitals and over 400 sites. These are the main projects I’ve worked on in the role.\n\n\nWhen activity data isn’t available for a site, its emissions have to be estimated with proxy data. I reduced the proxy data in Ascension’s carbon emissions inventory by 83% from baseline by replacing those estimates with activity data, which makes emissions tracking more accurate.\nAs part of this work, I built a matching process in Python that linked about 7,000 utility accounts to their properties using addresses, account numbers, ZIP codes, meter IDs and custom string-matching rules. I also sourced activity data for mobile fleet operations, and got district steam and chilled water data directly from the provider.\nPython\n\n\n\nI calculate Ascension’s Scope 1, 2 and 3 greenhouse gas emissions. The inventory captures 12 of the 15 Scope 3 categories, which is every category relevant to hospital operations.\nGHG Protocol\n\n\n\nI forecast carbon emissions with time series models and presented the results to leadership to inform planning for a power purchase agreement (PPA).\nTime series modeling\n\n\n\nI built a waste dashboard in Tableau that Environment of Care committees use at more than 40 sites of care. It tracks year-over-year change in recycling, pounds of regulated medical waste per patient day, and recycling as a share of solid waste. The goal is to drive friendly competition between sites.\nTableau\n\n\n\nI automated the program’s monthly data validation with Python and BigQuery scheduled queries. The process flags outliers, emails data owners, and syncs data between Google Sheets and BigQuery. It saves about 10 hours of manual work a month.\nPython, SQL, BigQuery, Google Sheets",
+    "crumbs": [
+      "About",
+      "Professional Experience"
+    ]
+  },
+  {
+    "objectID": "professional-experience.html#sustainability-analyst-data-management-lead",
+    "href": "professional-experience.html#sustainability-analyst-data-management-lead",
+    "title": "Professional Experience",
+    "section": "",
+    "text": "The Resource Group (Ascension) · Remote\nJanuary 2025 – Present\nI lead data management for Ascension’s sustainability program, which covers more than 75 hospitals and over 400 sites. These are the main projects I’ve worked on in the role.\n\n\nWhen activity data isn’t available for a site, its emissions have to be estimated with proxy data. I reduced the proxy data in Ascension’s carbon emissions inventory by 83% from baseline by replacing those estimates with activity data, which makes emissions tracking more accurate.\nAs part of this work, I built a matching process in Python that linked about 7,000 utility accounts to their properties using addresses, account numbers, ZIP codes, meter IDs and custom string-matching rules. I also sourced activity data for mobile fleet operations, and got district steam and chilled water data directly from the provider.\nPython\n\n\n\nI calculate Ascension’s Scope 1, 2 and 3 greenhouse gas emissions. The inventory captures 12 of the 15 Scope 3 categories, which is every category relevant to hospital operations.\nGHG Protocol\n\n\n\nI forecast carbon emissions with time series models and presented the results to leadership to inform planning for a power purchase agreement (PPA).\nTime series modeling\n\n\n\nI built a waste dashboard in Tableau that Environment of Care committees use at more than 40 sites of care. It tracks year-over-year change in recycling, pounds of regulated medical waste per patient day, and recycling as a share of solid waste. The goal is to drive friendly competition between sites.\nTableau\n\n\n\nI automated the program’s monthly data validation with Python and BigQuery scheduled queries. The process flags outliers, emails data owners, and syncs data between Google Sheets and BigQuery. It saves about 10 hours of manual work a month.\nPython, SQL, BigQuery, Google Sheets",
+    "crumbs": [
+      "About",
+      "Professional Experience"
+    ]
+  },
+  {
+    "objectID": "professional-experience.html#education",
+    "href": "professional-experience.html#education",
+    "title": "Professional Experience",
+    "section": "Education",
+    "text": "Education\nM.S., Data Science · CUNY School of Professional Studies\nAugust 2026 – December 2029 (expected)\n\nResearch focus: physics-informed machine learning.\nCoursework: DATA 607, Data Acquisition and Management.\n\nB.S., Data Science · Indiana University East\nDecember 2024\n\nGPA: 3.7\nOutstanding Student in Data Science award.",
+    "crumbs": [
+      "About",
+      "Professional Experience"
+    ]
+  },
+  {
+    "objectID": "professional-experience.html#skills",
+    "href": "professional-experience.html#skills",
+    "title": "Professional Experience",
+    "section": "Skills",
+    "text": "Skills\n\nLanguages: R, Python, SQL\nPython: pandas, scikit-learn, TensorFlow, PyTorch\nR: tidyverse, ggplot2, Quarto\nMachine learning: physics-informed neural networks (PINNs)\nStatistical modeling: time series forecasting\nData and visualization: Tableau, Power BI, Excel, PostgreSQL, BigQuery\nWorkflow: Git/GitHub, Google Workspace automation\nSustainability: GHG Protocol (Scope 1, 2 and 3 accounting), GRI Standards",
+    "crumbs": [
+      "About",
+      "Professional Experience"
     ]
   }
 ]
