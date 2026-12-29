@@ -12,8 +12,8 @@ website:
       - section: "About"
         href: index.qmd
         contents:
-          - href: resume.qmd
-            text: Resume
+          - href: professional-experience.qmd
+            text: Professional Experience
       - href: projects.qmd
         text: Projects
       - href: blog.qmd

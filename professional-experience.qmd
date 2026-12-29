@@ -1,0 +1,93 @@
+---
+title: "Professional Experience"
+aliases:
+  - resume.html
+---
+
+<!--
+To offer a downloadable PDF: save it in this folder as resume.pdf, then
+uncomment the line below.
+
+[Download PDF](resume.pdf){.btn .btn-primary}
+-->
+
+## Sustainability Analyst (Data Management Lead)
+
+**The Resource Group (Ascension)** · Remote \
+*January 2025 – Present*
+
+I lead data management for Ascension's sustainability program, which covers more
+than 75 hospitals and over 400 sites. These are the main projects I've worked on
+in the role.
+
+### Replacing estimates in the carbon emissions inventory
+
+When activity data isn't available for a site, its emissions have to be estimated
+with proxy data. I reduced the proxy data in Ascension's carbon emissions inventory
+by **83%** from baseline by replacing those estimates with activity data, which makes
+emissions tracking more accurate.
+
+As part of this work, I built a matching process in Python that linked about 7,000
+utility accounts to their properties using addresses, account numbers, ZIP codes,
+meter IDs and custom string-matching rules. I also sourced activity data for mobile
+fleet operations, and got district steam and chilled water data directly from the
+provider.
+
+*Python*
+
+### Scope 1, 2 and 3 emissions accounting
+
+I calculate Ascension's Scope 1, 2 and 3 greenhouse gas emissions. The inventory
+captures **12 of the 15 Scope 3 categories**, which is every category relevant to
+hospital operations.
+
+*GHG Protocol*
+
+### Forecasting carbon emissions
+
+I forecast carbon emissions with time series models and presented the results to
+leadership to inform planning for a power purchase agreement (PPA).
+
+*Time series modeling*
+
+### Waste dashboard for hospital sites
+
+I built a waste dashboard in Tableau that Environment of Care committees use at
+**more than 40 sites of care**. It tracks year-over-year change in recycling, pounds
+of regulated medical waste per patient day, and recycling as a share of solid waste.
+The goal is to drive friendly competition between sites.
+
+*Tableau*
+
+### Automated monthly data validation
+
+I automated the program's monthly data validation with Python and BigQuery scheduled
+queries. The process flags outliers, emails data owners, and syncs data between
+Google Sheets and BigQuery. It saves about **10 hours of manual work a month**.
+
+*Python, SQL, BigQuery, Google Sheets*
+
+## Education
+
+**M.S., Data Science** · CUNY School of Professional Studies \
+*August 2026 – December 2029 (expected)*
+
+- Research focus: physics-informed machine learning.
+- Coursework: DATA 607, Data Acquisition and Management.
+
+**B.S., Data Science** · Indiana University East \
+*December 2024*
+
+- GPA: 3.7
+- Outstanding Student in Data Science award.
+
+## Skills
+
+- **Languages:** R, Python, SQL
+- **Python:** pandas, scikit-learn, TensorFlow, PyTorch
+- **R:** tidyverse, ggplot2, Quarto
+- **Machine learning:** physics-informed neural networks (PINNs)
+- **Statistical modeling:** time series forecasting
+- **Data and visualization:** Tableau, Power BI, Excel, PostgreSQL, BigQuery
+- **Workflow:** Git/GitHub, Google Workspace automation
+- **Sustainability:** GHG Protocol (Scope 1, 2 and 3 accounting), GRI Standards
