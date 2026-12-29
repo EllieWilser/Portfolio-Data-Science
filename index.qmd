@@ -5,23 +5,24 @@ pagetitle: "About"
 about:
   template: solana
 ---
+Welcome to my Portfolio!
 
-I'm a sustainability data analyst working where healthcare sustainability meets data
+This is a collection of all my data science work, personal, academic and professional.
+
+## About Me
+
+In my professional career, I'm a sustainability data analyst working where healthcare sustainability meets data
 science. At The Resource Group, an Ascension subsidiary, I lead data management
 for Ascension's sustainability program. This involves calculating Scope 1, 2 and 3 emissions,
 building dashboards that help sites track progress, and leading automation initiatives. 
 
-With the rise of large language models, I think creativity has become one of the
-most important skills in data science. Generic solutions are now easy to come
-by, so the real value is in finding new ways to solve hard problems. That's what
-I want to bring to sustainability and energy reduction.
+Outside of Ascension, I am attending CUNY School of Professional Studies as a Data Science MS student. I recently finished my first semester, where my class projects focused on energy usage (See my project section). In my personal studies of Data Science, I am interested in neural networks that embed scientific principles between different fields like physics, biology and chemistry.
 
 
 ## My sustainability work at Ascension
 
 - Cut proxy data in the carbon emissions inventory by **83%** by building a
-  Python process that matches utility accounts to property accounts and by
-  sourcing better activity data.
+  Python process that matches utility accounts to property accounts and by sourcing activity data.
 - Calculate Scope 1, 2 and 3 emissions, capturing 12 of 15 Scope 3 categories:
   every category relevant to hospital operations.
 - Forecast carbon emissions and presented the results to leadership to inform
@@ -33,36 +34,10 @@ I want to bring to sustainability and energy reduction.
 
 [View my full resume →](resume.qmd)
 
-## What interests me in data science
-
-As I work through my M.S. in Data Science at CUNY School of Professional
-Studies, I'm most interested in lowering energy use in residential and
-commercial buildings, especially using data to help residents lower their
-energy bills.
-
-One approach I'm excited about is physics-informed machine learning: models
-that combine the physical laws behind a system with real-world data, so they
-stay reliable even when data is limited. These models are a natural fit for
-complex systems like buildings, where both the physics and the data matter.
-
-I'm especially interested in using these models to build digital twins, virtual
-copies of real buildings and systems. A digital twin lets you test a
-sustainability project before investing. The possibilities with digital twins are endless. Some
-example use cases:
-
-- HVAC upgrades and control strategies, such as scheduling and setpoint changes
-- Building envelope improvements, like insulation, windows and roofing
-- Solar and battery storage sizing
-- Energy demand forecasting and load shifting to lower peak usage and emissions
-- Central plant optimization, such as chillers, boilers and water use
-
-Healthcare facilities are among the most energy-intensive buildings, and they
-run 24/7. That makes them a high-impact place to get these decisions right.
-
 ## Skills
 
-R · Python · SQL · Tableau · Power BI · BigQuery · PyTorch · TensorFlow ·
-GHG Protocol · GRI Standards
+R | Python | SQL | Tableau | Power BI | BigQuery |
+GHG Protocol | GRI Standards
 
 ## Contact
 

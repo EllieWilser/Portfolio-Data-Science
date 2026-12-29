@@ -10,8 +10,8 @@ resources:
 
 My analysis is motivated by finding ways to improve energy estimations using easy to find
 data points for large scale estimations. Square footage is the most common way to estimate
-how much energy a building uses. I tested how well it works on its own, and how much the
-estimate improves when I add data points that are easy to find, like building type, region,
+how much energy a building uses. I tested how well square footage performed on its own, and how much the
+estimate improves when I add various data points, like building type, region,
 year built and main heating fuel. **Building type and heating fuel improve the estimate a lot
 for both homes and commercial buildings.**
 
@@ -24,19 +24,12 @@ for both homes and commercial buildings.**
 ## The question
 
 How well does square footage predict total annual energy use (BTUs), and how much does a
-multi-linear model improve when I add building type, census region, year built and main
+multilinear model improve with building type, census region, year built and main
 heating fuel?
 
-## What I did
-
-- **Two EIA surveys.** The 2020 Residential Energy Consumption Survey (RECS) covers 18,496
-  U.S. homes. The 2018 Commercial Buildings Energy Consumption Survey (CBECS) covers 6,436
-  U.S. commercial buildings.
-- **Log transformed** BTUs and square footage, since both are very right skewed.
-- **Weighted linear models**, adding predictors one step at a time and comparing adjusted
-  R² and RSS.
-- **Survey design.** I used the EIA replicate weights with the R `survey` package, so the
-  p-values account for how each survey was sampled.
+I used two national EIA surveys: RECS 2020 (18,496 homes) and CBECS 2018 (6,436 commercial
+buildings). I fit weighted linear models on the log of energy use, adding predictors one step
+at a time.
 
 ## Results
 
@@ -97,4 +90,4 @@ and propane is not counted in the commercial total. The latest public CBECS ener
 
 ## Tools
 
-R · dplyr · ggplot2 · survey · Quarto · EIA RECS and CBECS microdata
+R | dplyr | ggplot2 | survey | Quarto | EIA RECS and CBECS microdata

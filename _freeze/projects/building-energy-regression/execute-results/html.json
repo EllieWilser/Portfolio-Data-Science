@@ -1,0 +1,17 @@
+{
+  "hash": "7d3ba1ec0a5630c2ff37cbdefbbbbd3e",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"What Drives Building Energy Use Beyond Square Footage?\"\ndescription: \"Weighted regression on EIA survey data for U.S. homes and commercial buildings. A few easy to find data points improve energy estimates a lot compared to square footage alone.\"\ndate: 2026-12-22\ncategories: [R, regression, survey weights, residential energy, commercial energy]\nresources:\n  - household-energy-report.html\n  - commercial-energy-report.html\n---\n\nMy analysis is motivated by finding ways to improve energy estimations using easy to find\ndata points for large scale estimations. Square footage is the most common way to estimate\nhow much energy a building uses. I tested how well square footage performed on its own, and how much the\nestimate improves when I add various data points, like building type, region,\nyear built and main heating fuel. **Building type and heating fuel improve the estimate a lot\nfor both homes and commercial buildings.**\n\n[Read the homes report →](household-energy-report.html){target=\"_blank\"}\n\n[Read the commercial buildings report →](commercial-energy-report.html){target=\"_blank\"}\n\n[View the code on GitHub →](https://github.com/EllieWilser/household-energy-regression)\n\n## The question\n\nHow well does square footage predict total annual energy use (BTUs), and how much does a\nmultilinear model improve with building type, census region, year built and main\nheating fuel?\n\nI used two national EIA surveys: RECS 2020 (18,496 homes) and CBECS 2018 (6,436 commercial\nbuildings). I fit weighted linear models on the log of energy use, adding predictors one step\nat a time.\n\n## Results\n\n\n::: {.cell}\n::: {.cell-output-display}\n![](building-energy-regression_files/figure-html/r2-chart-1.png){fig-alt='Bar charts of adjusted R squared as predictors are added. Homes (RECS): square footage only 0.34, plus housing type and region 0.51, plus year built and heating fuel 0.63. Commercial buildings (CBECS): square footage only 0.54, plus building type and region 0.70, plus year built and heating fuel 0.75.' width=1600}\n:::\n:::\n\n\n- **Square footage alone misses a lot.** It explains about 34% of the variation for homes\n  and 54% for commercial buildings.\n- **The full models cut the RSS by 44% for homes and 47% for commercial buildings.**\n- **For homes, heating fuel matters most.** Electric heated homes use about 39% fewer BTUs\n  than similar homes heated with natural gas.\n- **For commercial buildings, building type matters most.** Restaurants and grocery stores\n  use about four times as much energy as offices of the same size, and warehouses about 53%\n  less.\n- **Year built helps for homes but not for commercial buildings.** Homes built in 2016-2020\n  use about 22% less energy than homes built before 1950.\n\n## Limitations\n\nThe surveys measure energy used at the building, so electric heating looks more efficient\nthan it would in a source energy comparison. Wood is not counted in either energy total,\nand propane is not counted in the commercial total. The latest public CBECS energy data is from 2018.\n\n## Tools\n\nR | dplyr | ggplot2 | survey | Quarto | EIA RECS and CBECS microdata\n",
+    "supporting": [
+      "building-energy-regression_files"
+    ],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

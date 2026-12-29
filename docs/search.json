@@ -4,7 +4,7 @@
     "href": "blog.html",
     "title": "Blog",
     "section": "",
-    "text": "Welcome to my blog\n\n\n\nnews\n\n\n\nWhat I’ll write about here.\n\n\n\n\n\nOct 11, 2026\n\n\n\n\n\nNo matching items",
+    "text": "Welcome to my blog\n\n\n\nnews\n\n\n\n\nWhat I’ll write about here.\n\n\n\n\n\n\nOct 11, 2026\n\n\n\n\n\nNo matching items",
     "crumbs": [
       "Blog"
     ]
@@ -75,7 +75,7 @@
     "href": "index.html",
     "title": "Ellie Wilser",
     "section": "",
-    "text": "I’m a sustainability data analyst working where healthcare sustainability meets data science. At The Resource Group, an Ascension subsidiary, I lead data management for Ascension’s sustainability program. This involves calculating Scope 1, 2 and 3 emissions, building dashboards that help sites track progress, and leading automation initiatives.\nWith the rise of large language models, I think creativity has become one of the most important skills in data science. Generic solutions are now easy to come by, so the real value is in finding new ways to solve hard problems. That’s what I want to bring to sustainability and energy reduction.",
+    "text": "Welcome to my Portfolio!\nThis is a collection of all my data science work, personal, academic and professional.",
     "crumbs": [
       "About"
     ]
@@ -85,7 +85,7 @@
     "href": "index.html#my-sustainability-work-at-ascension",
     "title": "Ellie Wilser",
     "section": "My sustainability work at Ascension",
-    "text": "My sustainability work at Ascension\n\nCut proxy data in the carbon emissions inventory by 83% by building a Python process that matches utility accounts to property accounts and by sourcing better activity data.\nCalculate Scope 1, 2 and 3 emissions, capturing 12 of 15 Scope 3 categories: every category relevant to hospital operations.\nForecast carbon emissions and presented the results to leadership to inform planning for a power purchase agreement.\nBuilt a Tableau waste dashboard used by Environment of Care committees at 40+ sites of care.\nAutomated monthly data validation, saving about 10 hours of manual work a month.\n\nView my full resume →",
+    "text": "My sustainability work at Ascension\n\nCut proxy data in the carbon emissions inventory by 83% by building a Python process that matches utility accounts to property accounts and by sourcing activity data.\nCalculate Scope 1, 2 and 3 emissions, capturing 12 of 15 Scope 3 categories: every category relevant to hospital operations.\nForecast carbon emissions and presented the results to leadership to inform planning for a power purchase agreement.\nBuilt a Tableau waste dashboard used by Environment of Care committees at 40+ sites of care.\nAutomated monthly data validation, saving about 10 hours of manual work a month.\n\nView my full resume →",
     "crumbs": [
       "About"
     ]
@@ -105,7 +105,7 @@
     "href": "index.html#skills",
     "title": "Ellie Wilser",
     "section": "Skills",
-    "text": "Skills\nR · Python · SQL · Tableau · Power BI · BigQuery · PyTorch · TensorFlow · GHG Protocol · GRI Standards",
+    "text": "Skills\nR | Python | SQL | Tableau | Power BI | BigQuery | GHG Protocol | GRI Standards",
     "crumbs": [
       "About"
     ]
@@ -125,14 +125,14 @@
     "href": "projects/heating-oil-buy-wait.html",
     "title": "Can You Save Money by Timing Heating Oil?",
     "section": "",
-    "text": "In rural communities like the one I grew up in, it is a common belief that you can save money on heating oil by buying at the right time. I built a model to test it for upstate New York. Timing the price turned out not to be a feasible way for homeowners to save money. Even a household that knew every price in advance would have saved only about $35 per season.\nRead the full report →\nView the code on GitHub →"
+    "text": "Growing up in a rural community, I often heard the common belief that you can save money on heating oil by buying at the right time. I built a model to test it for upstate New York. Timing the price turned out not to be a feasible way for homeowners to save money. Even a household that knew every price in advance would have saved only about $35 per season. A typical 275-gallon tank is too small to store a season’s worth of oil at a low price, which limits how much good timing can save.\nRead the full report →\nView the code on GitHub →"
   },
   {
     "objectID": "projects/heating-oil-buy-wait.html#the-question",
     "href": "projects/heating-oil-buy-wait.html#the-question",
     "title": "Can You Save Money by Timing Heating Oil?",
     "section": "The question",
-    "text": "The question\nA typical home tank holds about 275 gallons, and a refill can cost over $1,000. Prices change a lot over the winter. Given today’s prices and how much oil is left, should a household refill now or wait?"
+    "text": "The question\nA typical home tank holds about 275 gallons, and a refill can cost over $1,000. Prices often have large swings over the winter. In this project, I asked the following question:\nGiven today’s prices and how much oil is left, should a household refill now or wait?"
   },
   {
     "objectID": "projects/heating-oil-buy-wait.html#what-i-built",
@@ -160,21 +160,21 @@
     "href": "projects/heating-oil-buy-wait.html#tools",
     "title": "Can You Save Money by Timing Heating Oil?",
     "section": "Tools",
-    "text": "Tools\nR · tidyverse · tidymodels · ranger · XGBoost · Quarto · EIA and NOAA APIs"
+    "text": "Tools\nR | tidyverse | tidymodels | ranger | XGBoost | Quarto | EIA and NOAA APIs"
   },
   {
     "objectID": "projects/building-energy-regression.html",
     "href": "projects/building-energy-regression.html",
     "title": "What Drives Building Energy Use Beyond Square Footage?",
     "section": "",
-    "text": "My analysis is motivated by finding ways to improve energy estimations using easy to find data points for large scale estimations. Square footage is the most common way to estimate how much energy a building uses. I tested how well it works on its own, and how much the estimate improves when I add data points that are easy to find, like building type, region, year built and main heating fuel. Building type and heating fuel improve the estimate a lot for both homes and commercial buildings.\nRead the homes report →\nRead the commercial buildings report →\nView the code on GitHub →"
+    "text": "My analysis is motivated by finding ways to improve energy estimations using easy to find data points for large scale estimations. Square footage is the most common way to estimate how much energy a building uses. I tested how well square footage performed on its own, and how much the estimate improves when I add various data points, like building type, region, year built and main heating fuel. Building type and heating fuel improve the estimate a lot for both homes and commercial buildings.\nRead the homes report →\nRead the commercial buildings report →\nView the code on GitHub →"
   },
   {
     "objectID": "projects/building-energy-regression.html#the-question",
     "href": "projects/building-energy-regression.html#the-question",
     "title": "What Drives Building Energy Use Beyond Square Footage?",
     "section": "The question",
-    "text": "The question\nHow well does square footage predict total annual energy use (BTUs), and how much does a multi-linear model improve when I add building type, census region, year built and main heating fuel?"
+    "text": "The question\nHow well does square footage predict total annual energy use (BTUs), and how much does a multilinear model improve with building type, census region, year built and main heating fuel?\nI used two national EIA surveys: RECS 2020 (18,496 homes) and CBECS 2018 (6,436 commercial buildings). I fit weighted linear models on the log of energy use, adding predictors one step at a time."
   },
   {
     "objectID": "projects/building-energy-regression.html#what-i-did",
@@ -202,6 +202,16 @@
     "href": "projects/building-energy-regression.html#tools",
     "title": "What Drives Building Energy Use Beyond Square Footage?",
     "section": "Tools",
-    "text": "Tools\nR · dplyr · ggplot2 · survey · Quarto · EIA RECS and CBECS microdata"
+    "text": "Tools\nR | dplyr | ggplot2 | survey | Quarto | EIA RECS and CBECS microdata"
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Ellie Wilser",
+    "section": "About Me",
+    "text": "About Me\nIn my professional career, I’m a sustainability data analyst working where healthcare sustainability meets data science. At The Resource Group, an Ascension subsidiary, I lead data management for Ascension’s sustainability program. This involves calculating Scope 1, 2 and 3 emissions, building dashboards that help sites track progress, and leading automation initiatives.\nOutside of Ascension, I am attending CUNY School of Professional Studies as a Data Science MS student. I recently finished my first semester, where my class projects focused on energy usage (See my project section). In my personal studies of Data Science, I am interested in neural networks that embed scientific principles between different fields like physics, biology and chemistry.",
+    "crumbs": [
+      "About"
+    ]
   }
 ]
